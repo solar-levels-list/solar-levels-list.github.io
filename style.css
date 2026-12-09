@@ -73,3 +73,28 @@ footer{max-width:1200px;margin:0 auto;padding:10px 20px 30px;color:var(--muted);
   background: var(--bg);
   flex-shrink: 0;
 }
+.entry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.txt {
+  flex: 1;
+  min-width: 0;
+}
+.txt b,
+.txt small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.thumb {
+  width: 58px;
+  height: 33px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  flex-shrink: 0;
+}
